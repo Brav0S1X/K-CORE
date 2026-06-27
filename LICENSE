@@ -1,0 +1,172 @@
+# K‑Core Proprietary License
+
+Copyright © 2026 K‑Core.  
+All rights reserved.
+
+K‑Core is proprietary software owned by its copyright holder. This license governs the use of K‑Core and all associated software, services, components, and materials.
+
+---
+
+## 1. Acceptance of License
+
+By accessing or using K‑Core, you agree to be bound by this License and any applicable Terms of Service.
+
+If you do not agree to these terms, you must not access or use K‑Core.
+
+---
+
+## 2. Definition of K‑Core
+
+For the purposes of this License, **“K‑Core”** includes, but is not limited to:
+
+- the K‑Core website and web application  
+- the browser‑based operating environment and runtime  
+- user interface elements, layouts, and workflows  
+- browser extension components  
+- local agent components  
+- system integration modules and bridges  
+- communication protocols and APIs  
+- message schemas and internal interfaces  
+- binaries, source code, compiled artifacts, and build outputs  
+- installers, update systems, and configuration mechanisms  
+- documentation, technical specifications, and design assets  
+- branding elements including the K‑Core name, logo, icons, and visual identity  
+- any derivative, compiled, or deployed form of the software  
+
+---
+
+## 3. Limited License to Use
+
+Subject to compliance with this License and any applicable Terms of Service, the copyright holder grants you a **limited, non‑exclusive, non‑transferable, revocable license** to access and use K‑Core solely through its official website or officially distributed applications.
+
+This license permits you to use K‑Core strictly for its intended end‑user functionality.
+
+This License does **not** grant ownership of the software, nor does it grant any right to distribute, sublicense, modify, or commercially exploit K‑Core.
+
+---
+
+## 4. Ownership and Intellectual Property
+
+All rights, title, and interest in and to K‑Core — including its software, architecture, runtime behavior, design, user interface, communication protocols, APIs, documentation, and branding — remain the exclusive property of the copyright holder.
+
+Access to K‑Core does not transfer any intellectual property rights beyond the limited license explicitly granted in this document.
+
+---
+
+## 5. Restrictions
+
+Unless expressly permitted by this License or by prior written authorization from the copyright holder, you may not:
+
+- copy, reproduce, mirror, archive, or redistribute any part of K‑Core  
+- modify, adapt, translate, or create derivative works  
+- reverse engineer, decompile, disassemble, or deobfuscate the software  
+- analyze, inspect, or extract implementation details from the software  
+- extract or reuse any portion of the source code, binaries, or architecture  
+- distribute modified or unmodified versions of K‑Core  
+- host or deploy K‑Core as a service, platform, or hosted environment  
+- bypass, disable, or interfere with security, authentication, licensing, or integrity mechanisms  
+- connect unauthorized scripts, bots, extensions, agents, or automated systems  
+- perform automated scraping, crawling, or data extraction  
+- replicate or imitate K‑Core’s architecture, workflows, or user interface  
+
+---
+
+## 6. Anti‑Clone and Non‑Competition
+
+You may not use K‑Core, its design, architecture, documentation, screenshots, workflows, or any information obtained from its use to develop, assist in developing, or improve any product or service that is substantially similar to K‑Core.
+
+This includes systems that provide:
+
+- browser‑based operating environments  
+- web desktop platforms  
+- browser‑to‑local‑system bridges  
+- local agent mediated command execution  
+- browser‑based development environments  
+- system orchestration platforms with comparable architecture or functionality  
+
+---
+
+## 7. Browser Extension and Local Agent Components
+
+K‑Core may include proprietary browser extensions, local agents, and system integration components that enable communication between the web interface and the local operating environment.
+
+You may not:
+
+- modify, reverse engineer, or redistribute these components  
+- emulate or replicate their functionality  
+- intercept, forge, replay, or manipulate communications between components  
+- connect unauthorized clients or services to internal communication interfaces  
+
+---
+
+## 8. APIs and Internal Interfaces
+
+All internal APIs, communication protocols, message schemas, and integration mechanisms used by K‑Core are proprietary unless explicitly documented as public.
+
+You may not access, replicate, document, analyze, or implement these interfaces without prior written permission.
+
+---
+
+## 9. Artificial Intelligence and Automated Analysis
+
+K‑Core and any associated materials may not be used for:
+
+- training or evaluating machine learning or artificial intelligence systems  
+- generating datasets, training corpora, or derived models  
+- automated scraping, crawling, or indexing  
+- extracting code, architectural patterns, or behavioral data  
+
+---
+
+## 10. Security and Abuse
+
+You may not attempt to:
+
+- bypass or undermine security mechanisms  
+- conduct unauthorized penetration testing or vulnerability scanning  
+- exploit vulnerabilities within K‑Core  
+- interfere with the stability, availability, or integrity of the service  
+
+Violation of these provisions may result in immediate termination of access.
+
+---
+
+## 11. Termination
+
+This License automatically terminates if you violate any of its terms.
+
+Upon termination, you must immediately cease all use of K‑Core and destroy any copies of the software or related materials in your possession.
+
+---
+
+## 12. Disclaimer of Warranty
+
+K‑Core is provided **“as is”** and **“as available”**, without warranties of any kind, whether express or implied.
+
+The copyright holder does not guarantee that the software will be uninterrupted, error‑free, secure, or suitable for any particular purpose.
+
+---
+
+## 13. Limitation of Liability
+
+To the maximum extent permitted by applicable law, the copyright holder shall not be liable for any direct, indirect, incidental, special, consequential, or exemplary damages arising from the use of, or inability to use, K‑Core.
+
+This includes but is not limited to loss of data, system damage, business interruption, loss of profits, or security incidents.
+
+---
+
+## 14. Reservation of Rights
+
+All rights not expressly granted in this License are reserved by the copyright holder.
+
+---
+
+## 15. Contact and Licensing Inquiries
+
+For licensing requests, legal inquiries, permissions, partnership discussions, or other official communications regarding K‑Core, you may contact the project maintainers using the official support channel below.
+
+Official support and licensing contact:
+
+support@mrkia.ir
+
+Communications regarding licensing permissions, commercial usage rights, enterprise integrations, or other legal matters should be directed to this address.
