@@ -67,8 +67,8 @@ Usage of this software is strictly governed by the **[K-Core Proprietary License
 
 For licensing requests, enterprise integrations, or technical inquiries:
 - **Maintainer:** مستر کیا
-- **Email:** [support@mrkia.ir](mailto:support@mrkia.ir)
-- **Website:** [kia.sh](https://kia.sh)
+- **Email:** [contact@mrkia.ir](mailto:contact@mrkia.ir)
+- **Website:** [mrkia.ir](https://mrkia.ir)
 
 ---
 <p align="center">
