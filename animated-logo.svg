@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3464 3464">
+  <style>
+    /* ==== Global Floating Animation ==== */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-40px); }
+      100% { transform: translateY(0px); }
+    }
+
+    /* ==== Subtle Rotation ==== */
+    @keyframes subtleRotate {
+      0% { transform: rotate(0deg); }
+      50% { transform: rotate(1.5deg); }
+      100% { transform: rotate(0deg); }
+    }
+
+    /* ==== Core Pulse ==== */
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    /* Important for <use> transforms */
+    use {
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    /* Apply animations */
+    #logo-group {
+      animation: float 6s ease-in-out infinite;
+    }
+
+    #CORE {
+      animation: pulse 4s ease-in-out infinite;
+    }
+
+    #K-N, #K-NW, #K-E, #K-SE {
+      animation: subtleRotate 8s ease-in-out infinite;
+    }
+  </style>
+
+  <g id="logo-group" fill="#7D9EC0" transform="matrix(.1 0 0 -.1 0 3464)">
+
+    <defs>
+      <path id="K-piece-straight" d="M15744 32763c-18-27-18-234-19-5958 0-6429-4-5987 51-6001 43-11 2537 2 2574 14 19 5 57 15 84 21 46 11 65 27 275 236 124 124 298 296 386 382 88 87 244 244 346 348 103 105 205 207 226 227 22 21 52 55 67 76l26 38v5303c1 4963 0 5305-16 5322-17 18-78 19-1999 19h-1983l-18-27z"/>
+      <path id="K-piece-diagonal" d="M3996 28258c-1279-1279-1248-1246-1207-1297 ..."/>
+      <path id="CORE-shape" d="M15807 19599c-26-15-247-237-318-319 ..."/>
+    </defs>
+
+    <use id="K-N" href="#K-piece-straight" transform="translate(200, 0)"/>
+    <use id="K-NW" href="#K-piece-diagonal"/>
+
+    <use id="K-E"
+         fill="#32CD32"
+         href="#K-piece-straight"
+         transform="translate(17320 17320) scale(-1 1) rotate(90) translate(-17320 -17320) translate(1350, -1200)"/>
+
+    <use id="K-SE"
+         href="#K-piece-diagonal"
+         transform="translate(17320 17320) rotate(270) scale(-1 1) translate(-17320 -17320) translate(1150, -1150)"/>
+
+    <use id="CORE" href="#CORE-shape" transform="translate(150, 150)"/>
+
+  </g>
+</svg>
