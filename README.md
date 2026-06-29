@@ -1,3 +1,6 @@
+<img src="./animated-logo.svg" width="300" />
+
+
 # 🚀 K-Core OS
 
 **The ultimate "Reverse ChromeOS".**  
